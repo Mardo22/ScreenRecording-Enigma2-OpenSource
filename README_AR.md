@@ -47,13 +47,10 @@
 | ![](docs/images/05-osd-only.jpg) | ![](docs/images/06-about.jpg) |
 
 ## تم الاختبار
-| الصورة | Python | الجهاز | النتيجة |
-|---|---|---|---|
-| OpenBlackHole 6.0.005 | 3.14 | Vu+ Ultimo 4K | ✅ |
-| OpenATV 8.0 | 3.14 | Vu+ Ultimo 4K | مُخطَّط |
-| EGAMI 11.0 | 3.13 | Vu+ Ultimo 4K | مُخطَّط |
+✅ **Vu+ Ultimo 4K · OpenBlackHole 6.X.X · Python 3.14**
 
-قناة الاختبار: Qatar TV HD. سُجِّلت الأوضاع الثلاثة بالصوت؛ تُلتقط القوائم والقناة المباشرة معاً.
+سُجِّلت الأوضاع الثلاثة بالصوت؛ تُلتقط القوائم والقناة المباشرة معاً.
+ستُضاف صور OE-Alliance الأخرى (OpenATV، EGAMI) هنا بعد اختبارها.
 
 ## التثبيت
 الأسهل – عبر المُثبِّت (telnet أو SSH بصلاحية root):
@@ -61,7 +58,7 @@
 </div>
 
 ```sh
-wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-OpenSource/releases/latest/download/install.sh && sh /tmp/sr-install.sh
+wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-Enigma2-OpenSource/releases/latest/download/install.sh && sh /tmp/sr-install.sh
 ```
 
 <div dir="rtl">

@@ -41,18 +41,15 @@ Recordings are saved in `/media/hdd/movie/ScreenRecording` (the folder can be ch
 | ![](docs/images/05-osd-only.jpg) | ![](docs/images/06-about.jpg) |
 
 ## Tested
-| Image | Python | Receiver | Result |
-|---|---|---|---|
-| OpenBlackHole 6.0.005 | 3.14 | Vu+ Ultimo 4K | ✅ |
-| OpenATV 8.0 | 3.14 | Vu+ Ultimo 4K | planned |
-| EGAMI 11.0 | 3.13 | Vu+ Ultimo 4K | planned |
+✅ **Vu+ Ultimo 4K · OpenBlackHole 6.X.X · Python 3.14**
 
-Test channel: Qatar TV HD. All three modes recorded with audio; menus and the live channel are captured together.
+All three modes recorded with audio; the menus and the live channel are captured together.
+Other OE-Alliance images (OpenATV, EGAMI) will be added here after testing.
 
 ## Installation
 **Easiest – the installer** (telnet / SSH as root on the receiver):
 ```sh
-wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-OpenSource/releases/latest/download/install.sh && sh /tmp/sr-install.sh
+wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-Enigma2-OpenSource/releases/latest/download/install.sh && sh /tmp/sr-install.sh
 ```
 It finds your image, Python version and CPU type, downloads the matching package, checks its
 SHA-256 and installs it. `sh /tmp/sr-install.sh --check` only checks, without installing.
