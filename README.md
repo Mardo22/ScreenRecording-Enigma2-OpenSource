@@ -24,7 +24,7 @@ For about 16 years of Enigma2 – and since the first 4K receivers – you could
 | Mode | What is recorded | Result |
 |---|---|---|
 | **HD 720p** | channel + menus, 1280×720, from the receiver's hardware encoder | one MKV ready a few seconds after you stop |
-| **FHD 1080** | channel in original quality with all audio tracks + menus in 1920×1080 | merged into one MKV in the background after you stop |
+| **FHD 1080p** | channel in original quality with all audio tracks + menus in 1920×1080 | merged into one MKV in the background after you stop |
 | **OSD only** | only the menus / EPG / infobar (no TV picture) | a lossless `.mov` for editing, plus an MKV for the TV |
 
 Recordings are saved in `/media/hdd/movie/ScreenRecording` (the folder can be changed in Settings).
