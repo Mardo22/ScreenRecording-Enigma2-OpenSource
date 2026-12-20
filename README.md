@@ -70,6 +70,13 @@ Open **Screen Recording** from the plugin list (Menu → Plugins, the blue exten
 3. Do what you want to show. Press the plugin's **stop** to finish; the video is saved and a message appears on the TV.
 4. **Blue** = Recordings (play, delete). **Yellow** = Settings (folder, language, start delay, OSD → MKV). **MENU** = About.
 
+## Manual (PDF)
+Full illustrated user manual:
+- 🇬🇧 [English](docs/manual/Screen-Recording-Manual-EN.pdf)
+- 🇸🇰 [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf)
+- 🇩🇪 [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
+- 🇸🇦 [العربية](docs/manual/Screen-Recording-Manual-AR.pdf)
+
 ## Requirements
 `ffmpeg` (part of the images above). For **HD 720p** the receiver needs a free hardware encoder.
 ARMv7 with hardware FPU (**armv7ahf-neon**), Python 3.14 or 3.13. Other Python versions, MIPS or ARM64 are not supported – the installer tells you and changes nothing.

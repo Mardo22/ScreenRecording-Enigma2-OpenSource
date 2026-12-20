@@ -85,6 +85,13 @@ opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.0_py3.14_armv7ahf-
 3. اعرض ما تريد، ثم اضغط **إيقاف** في الإضافة؛ يُحفظ الفيديو وتظهر رسالة على التلفاز.
 4. **الأزرق** = التسجيلات (تشغيل، حذف). **الأصفر** = الإعدادات (المجلد، اللغة، مهلة البدء، OSD ← MKV). **MENU** = حول الإضافة.
 
+## الدليل (PDF)
+دليل المستخدم الكامل بالصور:
+- 🇸🇦 [العربية](docs/manual/Screen-Recording-Manual-AR.pdf)
+- 🇬🇧 [English](docs/manual/Screen-Recording-Manual-EN.pdf)
+- 🇸🇰 [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf)
+- 🇩🇪 [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
+
 ## المتطلبات
 `ffmpeg` (موجود في الصور أعلاه). لوضع **HD 720p** يحتاج الجهاز إلى مُرمِّز عتادي حر.
 معالج ARMv7 بوحدة فاصلة عائمة عتادية (**armv7ahf-neon**)، و Python 3.14 أو 3.13.
