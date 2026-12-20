@@ -23,6 +23,7 @@
 
 **الإصدار الحالي: 1.0** – حزمة مُترجمة لـ ARMv7 (الجهاز لا يحتاج إلى بناء أي شيء).
 
+🎬 شاهد الفيديو: **[تسجيل شاشة وقوائم جهاز إنيجما 2](https://youtu.be/7dUEvvBFTyI)**
 📺 قناة YouTube: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)**
 📄 دليل الاستخدام (PDF): العربية · English · Slovensky *(يصدر مع الإصدار)*
 

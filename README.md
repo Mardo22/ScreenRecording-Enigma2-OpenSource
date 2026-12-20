@@ -17,6 +17,7 @@ For about 16 years of Enigma2 – and since the first 4K receivers – you could
 
 **Current version: 1.0** – compiled package for ARMv7 (the receiver does not need to build anything).
 
+🎬 Watch the video: **[Screen Recording — record your Enigma2 screen as VIDEO](https://youtu.be/7dUEvvBFTyI)**
 📺 YouTube channel: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)**
 📄 User guide (PDF): English · العربية – Arabic · Slovensky *(coming with the release)*
 
