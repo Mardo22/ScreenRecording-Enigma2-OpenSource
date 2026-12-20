@@ -9,8 +9,9 @@
 # SHA-256 and installs it with opkg. If no package fits, it stops and changes nothing.
 
 VERSION="1.0"
+TAG="v1.0.0"
 REPO="Mardo22/ScreenRecording-Enigma2-OpenSource"     # GitHub repository
-BASE="https://github.com/$REPO/releases/download/v$VERSION"
+BASE="https://github.com/$REPO/releases/download/$TAG"
 PKG="enigma2-plugin-extensions-screenrecording"
 # Packages in this release: "python-version architecture"
 BUILDS="3.14 armv7ahf-neon
