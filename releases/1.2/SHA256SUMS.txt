@@ -1,0 +1,1 @@
+6d52db204648d1dd72778cff7675da1e993ddf9d992a112248b97e99584cf96e *enigma2-plugin-extensions-screenrecording_1.2_py3.14_armv7ahf-neon.ipk

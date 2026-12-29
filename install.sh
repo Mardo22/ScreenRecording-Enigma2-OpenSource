@@ -1,21 +1,20 @@
 #!/bin/sh
 # Screen Recording - Designed by Mardo22 - installer for OE-Alliance Enigma2 images.
 # Run it yourself on the receiver (telnet / SSH as root):
-#   wget -qO /tmp/sr-install.sh https://github.com/REPO/releases/latest/download/install.sh && sh /tmp/sr-install.sh
+#   wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-Enigma2-OpenSource/releases/latest/download/install.sh && sh /tmp/sr-install.sh
 # or copy install.sh, SHA256SUMS.txt and the .ipk files into one folder on the receiver and run
 #   sh install.sh            (the files next to the script are used, nothing is downloaded)
 #   sh install.sh --check    (only finds and checks the package, installs nothing)
 # It finds the CPU architecture and the Python version, picks the matching package, checks its
 # SHA-256 and installs it with opkg. If no package fits, it stops and changes nothing.
 
-VERSION="1.0"
-TAG="v1.0.0"
+VERSION="1.2"
+TAG="v1.2.0"
 REPO="Mardo22/ScreenRecording-Enigma2-OpenSource"     # GitHub repository
 BASE="https://github.com/$REPO/releases/download/$TAG"
 PKG="enigma2-plugin-extensions-screenrecording"
 # Packages in this release: "python-version architecture"
-BUILDS="3.14 armv7ahf-neon
-3.13 armv7ahf-neon"
+BUILDS="3.14 armv7ahf-neon"
 
 CHECK=0
 [ "$1" = "--check" ] && CHECK=1   # find + download + SHA-256 check only, no installation
