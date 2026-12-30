@@ -23,8 +23,14 @@
 
 **الإصدار الحالي: 1.2** – حزمة مُترجمة لـ ARMv7 (الجهاز لا يحتاج إلى بناء أي شيء).
 
-🎬 شاهد الفيديو: **[تسجيل شاشة وقوائم جهاز إنيجما 2](https://youtu.be/7dUEvvBFTyI)**
+🎬 شاهد الفيديو:
+
+- **العربية:** [تسجيل شاشة Vu+ Ultimo 4K بلا كمبيوتر ولا جهاز التقاط – شرح إضافة Screen Recording](https://youtu.be/DBMWXhEvJKo)
+- **English:** [Record Your Vu+ Ultimo 4K Screen – No PC, No Capture Card (Full Plugin Guide)](https://youtu.be/CHwbxud1i9c)
+- **#shorts:** [توقف عن تصوير التلفاز بهاتفك](https://youtu.be/an-RgEkZnt4) · [3 طرق لتسجيل شاشة جهازك](https://youtu.be/YPNG4TwLC_4) · [من التلفاز إلى هاتفك بلا كابل](https://youtu.be/rEmoKG3Egzc)
+
 📺 قناة YouTube: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)**
+
 📄 دليل الاستخدام (PDF): [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
 
 ## الجديد في الإصدار 1.2

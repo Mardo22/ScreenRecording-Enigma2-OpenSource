@@ -17,8 +17,14 @@ For about 16 years of Enigma2 – and since the first 4K receivers – you could
 
 **Current version: 1.2** – compiled package for ARMv7 (the receiver does not need to build anything).
 
-🎬 Watch the video: **[Screen Recording — record your Enigma2 screen as VIDEO](https://youtu.be/7dUEvvBFTyI)**
-📺 YouTube channel: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)**
+## Videos
+| | Full guide | Short videos |
+|---|---|---|
+| **English** | 🎬 [Record Your Vu+ Ultimo 4K Screen – No PC, No Capture Card (Full Plugin Guide)](https://youtu.be/CHwbxud1i9c) | [Stop filming your TV with a phone](https://youtu.be/tV5JU4Epg_U) · [3 ways to record your receiver](https://youtu.be/tzln5ahm5oE) · [From your TV to your phone](https://youtu.be/gK0owfQdrFI) |
+| **العربية** | 🎬 [تسجيل شاشة Vu+ Ultimo 4K بلا كمبيوتر ولا جهاز التقاط – شرح إضافة Screen Recording](https://youtu.be/DBMWXhEvJKo) | [توقف عن تصوير التلفاز بهاتفك](https://youtu.be/an-RgEkZnt4) · [3 طرق لتسجيل شاشة جهازك](https://youtu.be/YPNG4TwLC_4) · [من التلفاز إلى هاتفك بلا كابل](https://youtu.be/rEmoKG3Egzc) |
+
+📺 YouTube channel: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)** · First video (1.0): [Screen Recording — record your Enigma2 screen as VIDEO](https://youtu.be/7dUEvvBFTyI)
+
 📄 User guide (PDF): [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
 
 ## What is new in 1.2
