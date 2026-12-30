@@ -25,6 +25,8 @@ For about 16 years of Enigma2 – and since the first 4K receivers – you could
 
 📺 YouTube channel: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)** · First video (1.0): [Screen Recording — record your Enigma2 screen as VIDEO](https://youtu.be/7dUEvvBFTyI)
 
+🌐 **Step-by-step guide on our website:** [English](https://settvbox4u.netlify.app/screen-recording/guide/) · [العربية](https://settvbox4u.netlify.app/ar/screen-recording/guide/)
+
 📄 User guide (PDF): [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
 
 ## What is new in 1.2

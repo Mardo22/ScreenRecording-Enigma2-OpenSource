@@ -31,6 +31,8 @@
 
 📺 قناة YouTube: **[SetTvBox4U](https://www.youtube.com/@SetTvBox4U)**
 
+🌐 **الدليل خطوة بخطوة على موقعنا:** [العربية](https://settvbox4u.netlify.app/ar/screen-recording/guide/) · [English](https://settvbox4u.netlify.app/screen-recording/guide/)
+
 📄 دليل الاستخدام (PDF): [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
 
 ## الجديد في الإصدار 1.2
