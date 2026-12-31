@@ -8,13 +8,15 @@
 # It finds the CPU architecture and the Python version, picks the matching package, checks its
 # SHA-256 and installs it with opkg. If no package fits, it stops and changes nothing.
 
-VERSION="1.3"
-TAG="v1.3.0"
+VERSION="1.3.1"
+TAG="v1.3.1"
 REPO="Mardo22/ScreenRecording-Enigma2-OpenSource"     # GitHub repository
 BASE="https://github.com/$REPO/releases/download/$TAG"
 PKG="enigma2-plugin-extensions-screenrecording"
-# Packages in this release: "python-version architecture"
-BUILDS="3.14 armv7ahf-neon"
+# One package serves all the Python versions in PYTAG. Supported: "python-version architecture"
+PYTAG="3.13-3.14"
+BUILDS="3.13 armv7ahf-neon
+3.14 armv7ahf-neon"
 
 CHECK=0
 [ "$1" = "--check" ] && CHECK=1   # find + download + SHA-256 check only, no installation
@@ -37,7 +39,7 @@ FILE=""
 while read -r bpy barch; do
     [ "$bpy" = "$PYV" ] || continue
     for a in $ARCHS; do
-        if [ "$a" = "$barch" ]; then FILE="${PKG}_${VERSION}_py${bpy}_${barch}.ipk"; break 2; fi
+        if [ "$a" = "$barch" ]; then FILE="${PKG}_${VERSION}_py${PYTAG}_${barch}.ipk"; break 2; fi
     done
 done <<EOF
 $BUILDS

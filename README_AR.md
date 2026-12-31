@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# Screen Recording 1.3 لصور Enigma2 مفتوحة المصدر
+# Screen Recording 1.3.1 لصور Enigma2 مفتوحة المصدر
 
 </div>
 
@@ -21,7 +21,7 @@
 **Screen Recording هي أول إضافة تسجّل الشاشة نفسها كفيديو حقيقي.** صُنعت للشروحات: شغّلها من قائمة الإضافة،
 افعل ما تريد عرضه، ثم أوقفها، فيُحفظ الفيديو الجاهز على القرص الصلب، وتظهر رسالة على التلفاز عندما يصبح جاهزاً.
 
-**الإصدار الحالي: 1.3** – حزمة مُترجمة لـ ARMv7 (الجهاز لا يحتاج إلى بناء أي شيء).
+**الإصدار الحالي: 1.3.1** – حزمة مُترجمة لـ ARMv7 (الجهاز لا يحتاج إلى بناء أي شيء).
 
 🎬 شاهد الفيديو:
 
@@ -34,6 +34,10 @@
 🌐 **الدليل خطوة بخطوة على موقعنا:** [العربية](https://settvbox4u.com/ar/screen-recording/guide/) · [English](https://settvbox4u.com/screen-recording/guide/)
 
 📄 دليل الاستخدام (PDF): [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
+
+## الجديد في الإصدار 1.3.1
+- **تعمل الآن على EGAMI أيضا**: حزمة واحدة لإصدار Python 3.13 (EGAMI 11.0) وإصدار Python 3.14 (OpenBlackHole 6.0.005).
+- **إلغاء الدمج** يعمل الآن على EGAMI أيضا: يتوقف الدمج خلال ثوان قليلة وتبقى أجزاء التسجيل محفوظة.
 
 ## الجديد في الإصدار 1.3
 - **قنوات 4K**: يمكن تسجيلها بوضع HD 720p (25 صورة في الثانية) أو FHD 1080p (12.5 صورة في الثانية) مع القوائم والصوت. يحتاج التسجيل مؤقتا إلى نحو 2 جيجابايت من المساحة لكل دقيقة. بعض قنوات 4K المشفرة لا ترسل الصوت. تم الاختبار على Vu+ Ultimo 4K.
@@ -81,10 +85,12 @@
 | ![](docs/images/ar/07-web-list.jpg) | ![](docs/images/ar/08-web-vlc.jpg) |
 
 ## تم الاختبار
-✅ **Vu+ Ultimo 4K · OpenBlackHole 6.X.X · Python 3.14**
+✅ **Vu+ Ultimo 4K · OpenBlackHole 6.0.005 · Python 3.14**
+
+✅ **Vu+ Ultimo 4K · EGAMI 11.0 · Python 3.13**
 
 سُجِّلت الأوضاع الثلاثة بالصوت؛ تُلتقط القوائم والقناة المباشرة معاً.
-ستُضاف صور OE-Alliance الأخرى (OpenATV، EGAMI) هنا بعد اختبارها.
+ستُضاف صور OE-Alliance الأخرى (OpenATV) هنا بعد اختبارها.
 
 ## التثبيت
 الأسهل – عبر المُثبِّت (telnet أو SSH بصلاحية root):
@@ -100,12 +106,12 @@ wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-Enigma2-O
 يجد المُثبِّت الصورة ونسخة Python ونوع المعالج، ويحمّل الحزمة المناسبة، ويتحقق من SHA-256، ثم يثبّتها.
 الأمر `sh /tmp/sr-install.sh --check` يتحقق فقط دون تثبيت.
 
-**يدوياً:** حمّل الحزمة المناسبة لنسخة Python لديك من آخر [إصدار](../../releases/latest)، انسخها إلى `/tmp` في الجهاز، ثم:
+**يدوياً:** حمّل الملف `enigma2-plugin-extensions-screenrecording_1.3.1_py3.13-3.14_armv7ahf-neon.ipk` من آخر [إصدار](../../releases/latest) (الملف نفسه لإصداري Python 3.13 و 3.14)، انسخها إلى `/tmp` في الجهاز، ثم:
 
 </div>
 
 ```sh
-opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3_py3.14_armv7ahf-neon.ipk
+opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3.1_py3.13-3.14_armv7ahf-neon.ipk
 ```
 
 <div dir="rtl">
@@ -113,7 +119,7 @@ opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3_py3.14_armv7ahf-
 ثم أعد تشغيل الواجهة. تحقّق من التحميل يدوياً: يجب أن يطابق `sha256sum` ملف `SHA256SUMS.txt`.
 
 ## الاستخدام
-افتح **Screen Recording** من قائمة الإضافات (Menu ← Plugins، أو القائمة الزرقاء، أو لوحة OpenBh الخضراء). ثم:
+افتح **Screen Recording** من قائمة الإضافات (Menu ← Plugins، أو القائمة الزرقاء، أو اللوحة الخضراء). ثم:
 1. اختر الوضع (**HD 720p** أو **FHD 1080p** أو **فقط قوائم OSD**) واضغط **OK** أو الزر **الأخضر** للبدء.
 2. مهلة البدء القصيرة (2 / 5 / 10 ثوان، بزري `<` `>`) تمنحك وقتا لإغلاق القائمة، ثم يبدأ التسجيل.
 3. اعرض ما تريد. لا تغير القناة أثناء التسجيل.
@@ -129,7 +135,7 @@ opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3_py3.14_armv7ahf-
 
 ## المتطلبات
 `ffmpeg` (موجود في الصور أعلاه). لوضع **HD 720p** يحتاج الجهاز إلى مُرمِّز عتادي حر.
-معالج ARMv7 بوحدة فاصلة عائمة عتادية (**armv7ahf-neon**)، و Python 3.14.
+معالج ARMv7 بوحدة فاصلة عائمة عتادية (**armv7ahf-neon**)، و Python 3.13 أو 3.14.
 
 ## الترخيص
 مجاني للاستخدام. **جميع الحقوق محفوظة.** تُوزَّع الإضافة بصيغة مُترجمة فقط. راجع [LICENSE](LICENSE).

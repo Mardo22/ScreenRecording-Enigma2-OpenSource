@@ -1,5 +1,10 @@
 # Changelog – Screen Recording (OE-Alliance)
 
+## 1.3.1 (2026-12)
+- One package for Python 3.13 and 3.14: the plugin now also runs on EGAMI 11.0 (tested on Vu+ Ultimo 4K).
+- Cancel during merging: with ffmpeg 8.0 (EGAMI) the merge went on after Cancel. It now stops within a few seconds; the recording parts are kept.
+- Online update understands packages made for more than one Python version.
+
 ## 1.3 (2026-12)
 - 4K channels: the picture decoded for the TV is recorded in HD 720p (25 pictures/s) or FHD 1080p (12.5 pictures/s), with menus and sound. Some encrypted 4K channels give no sound.
 - Online update: a new version on GitHub is offered when the plugin opens and installed only after your OK (size and SHA-256 are checked). Can be switched off in Settings.

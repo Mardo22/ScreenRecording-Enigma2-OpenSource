@@ -1,4 +1,4 @@
-# Screen Recording 1.3 for open-source Enigma2 images
+# Screen Recording 1.3.1 for open-source Enigma2 images
 
 **Record what your receiver shows – the menus alone, or the menus together with the playing channel – into one video file, with your remote.**
 
@@ -15,7 +15,7 @@
 
 For about 16 years of Enigma2 – and since the first 4K receivers – you could only take a **picture** of the screen. **Screen Recording is the first plugin that records the screen itself as a real video.** It is made for tutorials: start it from the plugin menu, do what you want to show, stop it, and the finished video is saved on the hard disk. A message on the TV tells you when it is ready.
 
-**Current version: 1.3** – compiled package for ARMv7 (the receiver does not need to build anything).
+**Current version: 1.3.1** – compiled package for ARMv7 (the receiver does not need to build anything).
 
 ## Videos
 | | Full guide | Short videos |
@@ -29,7 +29,11 @@ For about 16 years of Enigma2 – and since the first 4K receivers – you could
 
 📄 User guide (PDF): [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
 
-## What is new in 1.3
+## What is new in 1.3.1
+- **Works on EGAMI too** – one package for Python 3.13 (EGAMI 11.0) and Python 3.14 (OpenBlackHole 6.0.005).
+- **Cancel during merging** now also works on EGAMI: it stops within a few seconds and the recording parts are kept.
+
+## What was new in 1.3
 - **4K channels** can be recorded in HD 720p (25 pictures/s) or FHD 1080p (12.5 pictures/s), with menus and sound. About 2 GB of free disk space per minute is needed until the video is ready. Some encrypted 4K channels give no sound. Tested on Vu+ Ultimo 4K.
 - **Online update** – when you open the plugin, it looks for a new version on GitHub and installs it only after your OK. You can switch this off in Settings. Versions 1.0 to 1.2 need one last installation by hand.
 
@@ -80,10 +84,12 @@ The channel is copied from the receiver's own stream. Only on 4K channels is the
 | ![](docs/images/ar/01-main.jpg) | ![](docs/images/ar/05-set.jpg) |
 
 ## Tested
-✅ **Vu+ Ultimo 4K · OpenBlackHole 6.X.X · Python 3.14**
+✅ **Vu+ Ultimo 4K · OpenBlackHole 6.0.005 · Python 3.14**
+
+✅ **Vu+ Ultimo 4K · EGAMI 11.0 · Python 3.13**
 
 All three modes recorded with audio; the menus and the live channel are captured together.
-Other OE-Alliance images (OpenATV, EGAMI) will be added here after testing.
+Other OE-Alliance images (OpenATV) will be added here after testing.
 
 ## Installation
 **Easiest – the installer** (telnet / SSH as root on the receiver):
@@ -94,15 +100,15 @@ It finds your image, Python version and CPU type, downloads the matching package
 SHA-256 and installs it. `sh /tmp/sr-install.sh --check` only checks, without installing.
 
 **By hand:**
-1. Download the package for your Python version from the latest **[Release](../../releases/latest)** (`python3 --version` shows it).
+1. Download `enigma2-plugin-extensions-screenrecording_1.3.1_py3.13-3.14_armv7ahf-neon.ipk` from the latest **[Release](../../releases/latest)** – the same file for Python 3.13 and 3.14.
 2. Copy it to `/tmp` on the receiver (FTP, user `root`).
-3. `opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3_py3.14_armv7ahf-neon.ipk`
+3. `opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3.1_py3.13-3.14_armv7ahf-neon.ipk`
 4. Restart the GUI.
 
 Check a download by hand: `sha256sum` must match `SHA256SUMS.txt`.
 
 ## Usage
-Open **Screen Recording** from the plugin list (Menu → Plugins, the blue extensions menu, or the OpenBh green panel). Then:
+Open **Screen Recording** from the plugin list (Menu → Plugins, the blue extensions menu, or the green panel). Then:
 
 1. Choose a mode (**HD 720p**, **FHD 1080p** or **OSD only**) and press **OK** – or the **green** button – to start.
 2. A short **start delay** (2 / 5 / 10 s, `<` `>` on the remote) gives you time to close the menu, then recording begins.
@@ -119,7 +125,7 @@ Full illustrated user manual:
 
 ## Requirements
 `ffmpeg` (part of the images above). For **HD 720p** the receiver needs a free hardware encoder.
-ARMv7 with hardware FPU (**armv7ahf-neon**), Python 3.14. Other Python versions, MIPS or ARM64 are not supported – the installer tells you and changes nothing.
+ARMv7 with hardware FPU (**armv7ahf-neon**), Python 3.13 or 3.14. Other Python versions, MIPS or ARM64 are not supported – the installer tells you and changes nothing.
 
 ## Credits
 Designed by **Mardo22 (SetTvBox4U)**, 2026. YouTube: [SetTvBox4U](https://www.youtube.com/@SetTvBox4U).
