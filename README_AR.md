@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# Screen Recording 1.2 لصور Enigma2 مفتوحة المصدر
+# Screen Recording 1.3 لصور Enigma2 مفتوحة المصدر
 
 </div>
 
@@ -21,7 +21,7 @@
 **Screen Recording هي أول إضافة تسجّل الشاشة نفسها كفيديو حقيقي.** صُنعت للشروحات: شغّلها من قائمة الإضافة،
 افعل ما تريد عرضه، ثم أوقفها، فيُحفظ الفيديو الجاهز على القرص الصلب، وتظهر رسالة على التلفاز عندما يصبح جاهزاً.
 
-**الإصدار الحالي: 1.2** – حزمة مُترجمة لـ ARMv7 (الجهاز لا يحتاج إلى بناء أي شيء).
+**الإصدار الحالي: 1.3** – حزمة مُترجمة لـ ARMv7 (الجهاز لا يحتاج إلى بناء أي شيء).
 
 🎬 شاهد الفيديو:
 
@@ -34,6 +34,10 @@
 🌐 **الدليل خطوة بخطوة على موقعنا:** [العربية](https://settvbox4u.com/ar/screen-recording/guide/) · [English](https://settvbox4u.com/screen-recording/guide/)
 
 📄 دليل الاستخدام (PDF): [العربية](docs/manual/Screen-Recording-Manual-AR.pdf) · [English](docs/manual/Screen-Recording-Manual-EN.pdf) · [Slovensky](docs/manual/Screen-Recording-Manual-SK.pdf) · [Deutsch](docs/manual/Screen-Recording-Manual-DE.pdf)
+
+## الجديد في الإصدار 1.3
+- **قنوات 4K**: يمكن تسجيلها بوضع HD 720p (25 صورة في الثانية) أو FHD 1080p (12.5 صورة في الثانية) مع القوائم والصوت. يحتاج التسجيل مؤقتا إلى نحو 2 جيجابايت من المساحة لكل دقيقة. بعض قنوات 4K المشفرة لا ترسل الصوت. تم الاختبار على Vu+ Ultimo 4K.
+- **التحديث عبر الإنترنت**: عند فتح الإضافة تبحث على GitHub عن إصدار جديد، ولا تثبته إلا بعد موافقتك. ويمكن إيقاف ذلك من الإعدادات. أما الإصدارات من 1.0 إلى 1.2 فتحتاج إلى تثبيت الإصدار 1.3 يدويا مرة واحدة.
 
 ## الجديد في الإصدار 1.2
 - **قوائم باللغة العربية** من اليمين إلى اليسار. اللغات: العربية، English، Slovensky، Deutsch.
@@ -52,13 +56,17 @@
 | **فقط قوائم OSD** | القوائم و EPG وشريط المعلومات فقط (بدون صورة القناة) | ملف `.mov` بلا فقدان للتحرير، مع ملف MKV للتلفاز |
 
 تُحفظ التسجيلات في `/media/hdd/movie/ScreenRecording` (يمكن تغيير المجلد في الإعدادات).
-**لا تُقرأ صورة التلفاز من الشاشة أبداً** – تُنسخ القناة من بث الجهاز نفسه.
+تُنسخ القناة من بث الجهاز نفسه. وفي قنوات 4K فقط تؤخذ الصورة كما جهزها الجهاز للتلفاز.
 
-## صور الشاشة (الإصدار 1.2، Vu+ Ultimo 4K، OpenBH 6.0)
+## صور الشاشة (الإصدار 1.3، Vu+ Ultimo 4K، OpenBH 6.0)
 
 | النافذة الرئيسية | أثناء التسجيل |
 |---|---|
 | ![](docs/images/ar/01-main.jpg) | ![](docs/images/ar/02-rec.jpg) |
+
+| على قناة 4K | التحديث عبر الإنترنت (مثال) |
+|---|---|
+| ![](docs/images/ar/09-main-4k.jpg) | ![](docs/images/ar/10-update.jpg) |
 
 | الدمج | التسجيلات |
 |---|---|
@@ -97,7 +105,7 @@ wget -qO /tmp/sr-install.sh https://github.com/Mardo22/ScreenRecording-Enigma2-O
 </div>
 
 ```sh
-opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.2_py3.14_armv7ahf-neon.ipk
+opkg install /tmp/enigma2-plugin-extensions-screenrecording_1.3_py3.14_armv7ahf-neon.ipk
 ```
 
 <div dir="rtl">

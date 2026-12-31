@@ -8,8 +8,8 @@
 # It finds the CPU architecture and the Python version, picks the matching package, checks its
 # SHA-256 and installs it with opkg. If no package fits, it stops and changes nothing.
 
-VERSION="1.2"
-TAG="v1.2.0"
+VERSION="1.3"
+TAG="v1.3.0"
 REPO="Mardo22/ScreenRecording-Enigma2-OpenSource"     # GitHub repository
 BASE="https://github.com/$REPO/releases/download/$TAG"
 PKG="enigma2-plugin-extensions-screenrecording"

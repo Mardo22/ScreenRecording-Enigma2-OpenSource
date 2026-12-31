@@ -1,5 +1,10 @@
 # Changelog – Screen Recording (OE-Alliance)
 
+## 1.3 (2026-12)
+- 4K channels: the picture decoded for the TV is recorded in HD 720p (25 pictures/s) or FHD 1080p (12.5 pictures/s), with menus and sound. Some encrypted 4K channels give no sound.
+- Online update: a new version on GitHub is offered when the plugin opens and installed only after your OK (size and SHA-256 are checked). Can be switched off in Settings.
+- Own texts for 4K channels in all four languages.
+
 ## 1.2 (2026-12)
 - Arabic menus, written from right to left.
 - Watch on phone & PC: a page in the home network with your recordings (QR code), to watch, download or open in VLC.
